@@ -1,0 +1,37 @@
+# Data Structures Project (C)
+
+## 📌 Overview
+This project demonstrates the implementation of fundamental data structures and algorithms using the C programming language.  
+It focuses on efficient data organization, manipulation, and problem-solving techniques.
+
+---
+
+## 🧠 Implemented Concepts
+- Linked Lists (Singly / Doubly if applicable)
+- Stack (Push, Pop, Peek operations)
+- Queue (Enqueue, Dequeue operations)
+- Sorting Algorithms (if included)
+- Searching Techniques
+- Memory Management using pointers
+
+---
+
+## ⚙️ Features
+- Dynamic memory allocation using pointers
+- Modular code structure
+- Menu-driven interface (if your project has one)
+- Efficient data manipulation and traversal
+
+---
+
+## 🛠️ Technologies Used
+- C Programming Language
+- Data Structures & Algorithms
+
+---
+
+## ▶️ How to Run
+
+1. Compile the code:
+```bash
+gcc main.c -o program
